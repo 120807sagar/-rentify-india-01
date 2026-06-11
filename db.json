@@ -1,0 +1,167 @@
+{
+  "products": [
+    {
+      "id": "prod-1",
+      "name": "Sony PlayStation 5 Console (Slim Edition)",
+      "description": "Experience lightning-fast loading with an ultra-high speed SSD, deeper immersion with support for haptic feedback, adaptive triggers, and 3D Audio, and an all-new generation of incredible PlayStation games. Includes 2 DualSense wireless controllers.",
+      "price": 399,
+      "deposit": 4000,
+      "category": "Electronics",
+      "images": [
+        "https://images.unsplash.com/photo-1606813907291-d86efa9b94db?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?auto=format&fit=crop&w=800&q=80"
+      ],
+      "location": "Nagpur",
+      "availability": "Available",
+      "isApproved": true,
+      "createdAt": "2026-06-07T10:54:26.365Z"
+    },
+    {
+      "id": "prod-4",
+      "name": "Sony Alpha 7 III Mirrorless Camera",
+      "description": "Professional full-frame mirrorless camera paired with a versatile 24-70mm f/2.8 lens. Unmatched detail, 10fps continuous shooting, outstanding auto-focus speed, and dual SD cards. Includes 3 spare batteries and a 128GB fast SD card.",
+      "price": 1199,
+      "deposit": 8000,
+      "category": "Cameras",
+      "images": [
+        "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1452780212940-6f5c0d14d84a?auto=format&fit=crop&w=800&q=80"
+      ],
+      "location": "Nagpur",
+      "availability": "Available",
+      "isApproved": true,
+      "createdAt": "2026-06-07T10:54:26.365Z"
+    },
+    {
+      "id": "prod-5",
+      "name": "Premium Chesterfield Leather Sofa",
+      "description": "Add timeless vintage elegance to your flat or office reception in Nagpur. Generous 3-seater luxury leather padding, deep hand-tufted cushions, iconic rolled arms, and fine mahogany-stained legs. Perfect for transient shoots or luxury stays.",
+      "price": 499,
+      "deposit": 6000,
+      "category": "Furniture",
+      "images": [
+        "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1484101403633-562f891dc89a?auto=format&fit=crop&w=800&q=80"
+      ],
+      "location": "Nagpur",
+      "availability": "Available",
+      "isApproved": true,
+      "createdAt": "2026-06-07T10:54:26.365Z"
+    },
+    {
+      "id": "prod-6",
+      "name": "JBL PartyBox 310 Portable Bluetooth Speaker",
+      "description": "Huge sound, dazzling lights, and unbelievable power. 240 Watts of signature JBL audio with a synced beat-driven light show, telescopic handle + wheels, dual mic or guitar inputs, and 18-hour battery. Perfect for pool parties and wedding sangeet.",
+      "price": 799,
+      "deposit": 5000,
+      "category": "Event Equipment",
+      "images": [
+        "https://images.unsplash.com/photo-1545454675-3531b543be5d?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=800&q=80"
+      ],
+      "location": "Nagpur",
+      "availability": "Available",
+      "isApproved": true,
+      "createdAt": "2026-06-07T10:54:26.365Z"
+    },
+    {
+      "id": "prod-7",
+      "name": "IFB 8 Kg Front Load Washing Machine",
+      "description": "Fully automatic front-loading washing machine featuring premium 3D Wash, Steam Refresh, and Aqua Energie technology. Fully sanitized and tested between rentals with 100% spotless drum. Express delivery and install available in Nagpur.",
+      "price": 299,
+      "deposit": 3000,
+      "category": "Home Appliances",
+      "images": [
+        "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1626806787461-102c1bfaaea1?auto=format&fit=crop&w=800&q=80"
+      ],
+      "location": "Nagpur",
+      "availability": "Available",
+      "isApproved": true,
+      "createdAt": "2026-06-07T10:54:26.365Z"
+    },
+    {
+      "id": "prod-8",
+      "name": "Cozqo 4-Person Waterproof Camping Tent",
+      "description": "Ready for adventurous exploration in Maharashtra. Quick automatic hydraulic setup, spacious cabin fitting up to 4 adults comfortably, high rain protection index, mesh double doors, and dual-layer flysheet for ventilation. Comes in a light portable duffel.",
+      "price": 199,
+      "deposit": 15000,
+      "category": "Sports Equipment",
+      "images": [
+        "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=800&q=80",
+        "https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?auto=format&fit=crop&w=800&q=80"
+      ],
+      "location": "Nagpur",
+      "availability": "Rented",
+      "isApproved": true,
+      "createdAt": "2026-06-07T10:54:26.365Z"
+    }
+  ],
+  "rentals": [
+    {
+      "id": "rent-1",
+      "productId": "prod-8",
+      "productName": "Cozqo 4-Person Waterproof Camping Tent",
+      "productImage": "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?auto=format&fit=crop&w=200&q=80",
+      "userId": "user-1",
+      "userName": "Rohan Deshmukh",
+      "userMobile": "9876543210",
+      "durationDays": 5,
+      "totalPrice": 995,
+      "securityDeposit": 15000,
+      "status": "Rented",
+      "requestDate": "2026-06-03T10:54:26.365Z"
+    },
+    {
+      "id": "rent-2",
+      "productId": "prod-1",
+      "productName": "Sony PlayStation 5 Console (Slim Edition)",
+      "productImage": "https://images.unsplash.com/photo-1606813907291-d86efa9b94db?auto=format&fit=crop&w=200&q=80",
+      "userId": "user-1",
+      "userName": "Rohan Deshmukh",
+      "userMobile": "9876543210",
+      "durationDays": 3,
+      "totalPrice": 1197,
+      "securityDeposit": 4000,
+      "status": "Pending",
+      "requestDate": "2026-06-07T10:54:26.365Z"
+    }
+  ],
+  "users": [
+    {
+      "id": "user-admin",
+      "name": "Sagar Patil (Admin)",
+      "email": "sagrapatil120807@gmail.com",
+      "mobile": "9209064213",
+      "role": "Admin",
+      "isBlocked": false,
+      "kycStatus": "Verified",
+      "kycDocType": "Aadhaar Card",
+      "kycDocNumber": "XXXX-XXXX-1208",
+      "createdAt": "2026-06-07T10:54:26.365Z"
+    },
+    {
+      "id": "user-1",
+      "name": "Rohan Deshmukh",
+      "email": "rohan@gmail.com",
+      "mobile": "9876543210",
+      "role": "User",
+      "isBlocked": false,
+      "kycStatus": "Pending",
+      "kycDocType": "PAN Card",
+      "kycDocNumber": "ABCDE1234F",
+      "kycFrontImage": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=600&q=80",
+      "createdAt": "2026-06-07T10:54:26.365Z"
+    }
+  ],
+  "inquiries": [
+    {
+      "id": "inq-1",
+      "name": "Amit Sharma",
+      "email": "amit.sharma@yahoo.com",
+      "phone": "9123456789",
+      "message": "Do you provide home delivery for the Mahindra Thar, or do I need to pick it up from your Nagpur showroom?",
+      "createdAt": "2026-06-06T10:54:26.365Z"
+    }
+  ]
+}
